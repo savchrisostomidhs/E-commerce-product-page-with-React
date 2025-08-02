@@ -1,0 +1,146 @@
+.info {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    justify-content: center;
+    width: 45%;
+}
+
+.company {
+    color: hsl(219, 9%, 45%);
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+}
+
+h1 {
+    color: hsl(220, 13%, 13%);
+    font-size: 38px;
+    margin-bottom: 20px;
+}
+
+.paragraph {
+    color: hsl(219, 9%, 45%);
+    line-height: 26px;
+}
+
+.price {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.cost {
+    color: hsl(220, 13%, 13%);
+    display: flex;
+    font-size: 20px;
+    font-weight: 700;
+    gap: 10px;
+    letter-spacing: 1px;
+}
+
+.percent {
+    align-items: center;
+    background-color: hsl(220, 13%, 13%);
+    border-radius: 4px;
+    color: white;
+    display: flex;
+    font-size: 12px;
+    font-weight: 600;
+    height: fit-content;
+    justify-content: center;
+    margin-top: 5px;
+    padding: 2px 5px;
+}
+
+.discount {
+    color: hsl(219, 9%, 45%);
+    font-size: 12px;
+    font-weight: 700;
+    text-decoration: line-through;
+}
+
+.cart-section {
+    display: flex;
+    gap: 10px;
+    height: 55px;
+    justify-content: space-between;
+    width: 100%;
+}
+
+.items {
+    align-items: center;
+    background-color: hsl(223, 64%, 98%);
+    border-radius: 10px;
+    color: hsl(220, 13%, 13%);
+    display: flex;
+    font-weight: 600;
+    gap: 10px;
+    height: 100%;
+    justify-content: space-between;
+    padding: 20px;
+    user-select: none;
+    width: 35%;
+}
+
+.items img {
+    cursor: pointer;
+}
+
+.items img:hover {
+    opacity: 0.6;
+}
+
+.add-to-cart {
+    align-items: center;
+    background-color: hsl(26, 100%, 55%);
+    border-radius: 10px;
+    border: none;
+    color: hsl(220, 13%, 13%);
+    cursor: pointer;
+    display: flex;
+    font-family: "Kumbh Sans", sans-serif;
+    font-weight: 700;
+    gap: 20px;
+    height: 100%;
+    justify-content: center;
+    width: 65%;
+}
+
+.add-to-cart:hover {
+    background-color: hsla(26, 100%, 55%, 0.6);
+}
+
+.add-to-cart path {
+    fill: hsl(220, 13%, 13%);
+}
+
+@media (max-width: 850px) {
+    .info {
+        padding: 20px;
+        width: 100%;
+    }
+
+    .price {
+        align-items: center;
+        flex-direction: row;
+        justify-content: space-between;
+        width: 100%;
+    }
+
+    .cart-section {
+        flex-direction: column;
+        height: fit-content;
+    }
+
+    .items {
+        height: 40px;
+        width: 100%;
+    }
+
+    .add-to-cart {
+        height: 40px;
+        width: 100%;
+    }
+}
